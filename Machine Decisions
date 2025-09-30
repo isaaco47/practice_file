@@ -1,0 +1,11 @@
+let withdraw = prompt("How much money do you want to withdraw?")
+
+let dollars = parseInt(withdraw)
+
+if(dollars >= 500){
+    console.log("Thats alot, have a nice day!")
+}else if(dollars < 500 && dollars >= 100){
+    console.log("Thats a little low...")
+}else{
+    console.log("What are you broke?!")
+}
